@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connect Four — Premium Edition</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1 class="logo">Connect<span>Four</span></h1>
+      <div class="stats">
+        <div class="stat-card">
+          <span class="stat-label">Moves</span>
+          <span class="stat-value" id="moveCounter">0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="turn-panel">
+      <div class="turn-indicator" id="turnIndicator">
+        <span class="turn-disc red" id="turnDisc"></span>
+        <span class="turn-text" id="turnText">Red's Turn</span>
+      </div>
+      <div class="status-banner" id="statusBanner"></div>
+    </div>
+
+    <main class="board-wrapper">
+      <div class="board" id="board" aria-label="Connect Four board"></div>
+    </main>
+
+    <footer class="controls">
+      <button class="btn btn-primary" id="restartBtn">Restart Round</button>
+      <button class="btn btn-secondary" id="newGameBtn">New Game</button>
+    </footer>
+
+    <div class="scoreboard">
+      <div class="score-card red-score">
+        <span class="score-label">Red</span>
+        <span class="score-value" id="redScore">0</span>
+      </div>
+      <div class="score-card yellow-score">
+        <span class="score-label">Yellow</span>
+        <span class="score-value" id="yellowScore">0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay">
+    <div class="overlay-card">
+      <h2 id="overlayTitle">Game Over</h2>
+      <p id="overlayMessage"></p>
+      <button class="btn btn-primary" id="overlayBtn">Play Again</button>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
